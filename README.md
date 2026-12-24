@@ -18,5 +18,4 @@ M.Tech Biotechnology graduate from PSG College of Technology, Coimbatore, specia
 - Metagenomics analysis
 - Roary pan-genome analysis
 
-## Contact
-- LinkedIn: (add your LinkedIn link here)
+[LinkedIn](https://www.linkedin.com/in/Sonia-saravanan)
